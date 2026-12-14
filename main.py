@@ -3,8 +3,8 @@
 from pathlib import Path
 
 LINE = (
-    "My AI invented a citation, apologized by citing another fake one, "
-    "then offered to put both in a table."
+    "My AI invented a citation, apologized with a second fake citation, "
+    "then cited its own apology."
 )
 OUTPUT_PATH = Path("/output/entry.txt")
 
